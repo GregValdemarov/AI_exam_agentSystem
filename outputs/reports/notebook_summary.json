@@ -1,0 +1,112 @@
+{
+  "model": {
+    "model": "mistral:latest",
+    "base_url": "http://127.0.0.1:11434",
+    "available": true,
+    "enabled": true,
+    "health_error": "",
+    "cache_entries": 1
+  },
+  "scenarios": [
+    {
+      "level": "weak",
+      "run_id": "20261209-172641-weak-e17645",
+      "steps": 59,
+      "llm_calls": 0,
+      "llm_cache_hits": 1,
+      "replans": 2,
+      "average": 2.0,
+      "grade": "неудовлетворительно (2)",
+      "needs_review": [
+        "oop",
+        "complexity",
+        "functions",
+        "exceptions",
+        "types"
+      ]
+    },
+    {
+      "level": "medium",
+      "run_id": "20261209-172641-medium-57824f",
+      "steps": 30,
+      "llm_calls": 0,
+      "llm_cache_hits": 1,
+      "replans": 0,
+      "average": 7.3,
+      "grade": "хорошо (4)",
+      "needs_review": []
+    },
+    {
+      "level": "strong",
+      "run_id": "20261209-172641-strong-24d7fb",
+      "steps": 30,
+      "llm_calls": 0,
+      "llm_cache_hits": 1,
+      "replans": 0,
+      "average": 9.5,
+      "grade": "отлично (5)",
+      "needs_review": []
+    }
+  ],
+  "baseline": {
+    "mode": "single-agent",
+    "model": "mistral:latest",
+    "llm_source": "fallback",
+    "latency_ms": 0,
+    "plan": [
+      {
+        "topic": "Типы данных и изменяемость",
+        "hours": 2.0
+      },
+      {
+        "topic": "Функции, аргументы и области видимости",
+        "hours": 2.0
+      },
+      {
+        "topic": "ООП: классы и наследование",
+        "hours": 2.0
+      },
+      {
+        "topic": "Исключения и контекстные менеджеры",
+        "hours": 2.0
+      },
+      {
+        "topic": "Алгоритмы и сложность",
+        "hours": 2.0
+      }
+    ],
+    "questions": [
+      {
+        "topic": "Типы данных и изменяемость",
+        "text": "Базовый вопрос по теме «Типы данных и изменяемость»",
+        "predicted_score": 5.0
+      },
+      {
+        "topic": "Функции, аргументы и области видимости",
+        "text": "Базовый вопрос по теме «Функции, аргументы и области видимости»",
+        "predicted_score": 5.0
+      },
+      {
+        "topic": "ООП: классы и наследование",
+        "text": "Базовый вопрос по теме «ООП: классы и наследование»",
+        "predicted_score": 5.0
+      },
+      {
+        "topic": "Исключения и контекстные менеджеры",
+        "text": "Базовый вопрос по теме «Исключения и контекстные менеджеры»",
+        "predicted_score": 5.0
+      },
+      {
+        "topic": "Алгоритмы и сложность",
+        "text": "Базовый вопрос по теме «Алгоритмы и сложность»",
+        "predicted_score": 5.0
+      }
+    ],
+    "predicted_average": 5.0,
+    "predicted_grade": "удовлетворительно (3)",
+    "note": "Детерминированный fallback: один агент не проверяет ответы и не адаптируется.",
+    "calls": 0,
+    "cache_hits": 0,
+    "fallbacks": 1
+  }
+}

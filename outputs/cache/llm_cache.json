@@ -1,0 +1,43 @@
+{
+  "64e4c3eedbc203a0b13a3d0b59fcac816ddd5dc8525774e27b51f19a7ca657a3": {
+    "task": "planner.assess",
+    "model": "mistral:latest",
+    "data": {
+      "topics": [
+        {
+          "topic_id": "types",
+          "difficulty": 2,
+          "importance": 5,
+          "rationale": "Основные типы данных в Python, их изменяемость и особенности (list, tuple, dict, set, срезы, ссылочная семантика, поверхностное и глубокое копирование, хешируемость)"
+        },
+        {
+          "topic_id": "functions",
+          "difficulty": 3,
+          "importance": 4,
+          "rationale": "Функции, аргументы, области видимости, замыкания, изменяемые значения по умолчанию, LEGB"
+        },
+        {
+          "topic_id": "oop",
+          "difficulty": 4,
+          "importance": 4,
+          "rationale": "ООП: классы и наследование, MRO, super(), dunder-методы, композиция и наследование"
+        },
+        {
+          "topic_id": "exceptions",
+          "difficulty": 3,
+          "importance": 4,
+          "rationale": "Исключения и контекстные менеджеры, try/except/else/finally, raise, собственные исключения, with, __enter__ и __exit__"
+        },
+        {
+          "topic_id": "complexity",
+          "difficulty": 4,
+          "importance": 4,
+          "rationale": "Алгоритмы и сложность, O-нотация, list, set и dict, сортировка, хеширование, типичные операции и их стоимость"
+        }
+      ]
+    },
+    "raw": "{\"topics\": [\n  {\n    \"topic_id\": \"types\",\n    \"difficulty\": 2,\n    \"importance\": 5,\n    \"rationale\": \"Основные типы данных в Python, их изменяемость и особенности (list, tuple, dict, set, срезы, ссылочная семантика, поверхностное и глубокое копирование, хешируемость)\"\n  },\n  {\n    \"topic_id\": \"functions\",\n    \"difficulty\": 3,\n    \"importance\": 4,\n    \"rationale\": \"Функции, аргументы, области видимости, замыкания, изменяемые значения по умолчанию, LEGB\"\n  },\n  {\n    \"topic_id\": \"oop\",\n    \"difficulty\": 4,\n    \"importance\": 4,\n    \"rationale\": \"ООП: классы и наследование, MRO, super(), dunder-методы, композиция и наследование\"\n  },\n  {\n    \"topic_id\": \"exceptions\",\n    \"difficulty\": 3,\n    \"importance\": 4,\n    \"rationale\": \"Исключения и контекстные менеджеры, try/except/else/finally, raise, собственные исключения, with, __enter__ и __exit__\"\n  },\n  {\n    \"topic_id\": \"complexity\",\n    \"difficulty\": 4,\n    \"importance\": 4,\n    \"rationale\": \"Алгоритмы и сложность, O-нотация, list, set и dict, сортировка, хеширование, типичные операции и их стоимость\"\n  }\n]}",
+    "latency_ms": 105699,
+    "created_at": "2026-12-09T17:23:40"
+  }
+}

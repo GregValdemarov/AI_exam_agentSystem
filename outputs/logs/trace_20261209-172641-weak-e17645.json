@@ -1,0 +1,1013 @@
+[
+  {
+    "node": "planner",
+    "keys": [
+      "attempts_on_topic",
+      "current_topic_id",
+      "current_topic_index",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "plan_version",
+      "replan_count",
+      "total_steps"
+    ],
+    "phase": "planned",
+    "topic": "oop",
+    "elapsed_ms": 5
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "oop",
+    "elapsed_ms": 1
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "oop",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "oop",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "remediation",
+    "topic": "oop",
+    "elapsed_ms": 1
+  },
+  {
+    "node": "explainer",
+    "keys": [
+      "events",
+      "explanations",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "explained",
+    "topic": "oop",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "oop",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "oop",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "oop",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "needs_review",
+    "topic": "oop",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "advance",
+    "keys": [
+      "attempts_on_topic",
+      "current_answer",
+      "current_attempt_no",
+      "current_question",
+      "current_topic_id",
+      "current_topic_index",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "total_steps"
+    ],
+    "phase": "next_topic",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "complexity",
+    "elapsed_ms": 1
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "remediation",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "explainer",
+    "keys": [
+      "events",
+      "explanations",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "explained",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "needs_review",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "advance",
+    "keys": [
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "total_steps"
+    ],
+    "phase": "replan",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "adaptive_planner",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "plan_version",
+      "replan_count",
+      "total_steps"
+    ],
+    "phase": "after_replan",
+    "topic": "complexity",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "advance",
+    "keys": [
+      "attempts_on_topic",
+      "current_answer",
+      "current_attempt_no",
+      "current_question",
+      "current_topic_id",
+      "current_topic_index",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "total_steps"
+    ],
+    "phase": "next_topic",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "functions",
+    "elapsed_ms": 1
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "remediation",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "explainer",
+    "keys": [
+      "events",
+      "explanations",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "explained",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "needs_review",
+    "topic": "functions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "advance",
+    "keys": [
+      "attempts_on_topic",
+      "current_answer",
+      "current_attempt_no",
+      "current_question",
+      "current_topic_id",
+      "current_topic_index",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "total_steps"
+    ],
+    "phase": "next_topic",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "exceptions",
+    "elapsed_ms": 1
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "remediation",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "explainer",
+    "keys": [
+      "events",
+      "explanations",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "explained",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "needs_review",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "advance",
+    "keys": [
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "total_steps"
+    ],
+    "phase": "replan",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "adaptive_planner",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "plan_version",
+      "replan_count",
+      "total_steps"
+    ],
+    "phase": "after_replan",
+    "topic": "exceptions",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "advance",
+    "keys": [
+      "attempts_on_topic",
+      "current_answer",
+      "current_attempt_no",
+      "current_question",
+      "current_topic_id",
+      "current_topic_index",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "total_steps"
+    ],
+    "phase": "next_topic",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "types",
+    "elapsed_ms": 1
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "remediation",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "explainer",
+    "keys": [
+      "events",
+      "explanations",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "explained",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "questioner",
+    "keys": [
+      "current_attempt_no",
+      "current_question",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "total_steps",
+      "used_question_ids"
+    ],
+    "phase": "asking",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_ask",
+    "keys": [
+      "attempts_on_topic",
+      "current_attempt_no",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "awaiting_answer",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "student",
+    "keys": [
+      "current_answer",
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "answering",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "examiner_grade",
+    "keys": [
+      "events",
+      "failed_streak",
+      "failed_streak_topics",
+      "last_feedback",
+      "last_score",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "topic_results",
+      "total_steps"
+    ],
+    "phase": "needs_review",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "advance",
+    "keys": [
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "plan",
+      "total_steps"
+    ],
+    "phase": "final",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "ticket_builder",
+    "keys": [
+      "events",
+      "final_ticket",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "question_bank",
+      "tickets",
+      "total_steps"
+    ],
+    "phase": "final_student",
+    "topic": "types",
+    "elapsed_ms": 4
+  },
+  {
+    "node": "final_student",
+    "keys": [
+      "events",
+      "final_answers",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "final_grading",
+    "topic": "types",
+    "elapsed_ms": 0
+  },
+  {
+    "node": "final_examiner",
+    "keys": [
+      "events",
+      "final_result",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "total_steps"
+    ],
+    "phase": "reported",
+    "topic": "types",
+    "elapsed_ms": 1
+  },
+  {
+    "node": "reporter",
+    "keys": [
+      "events",
+      "llm_cache_hits",
+      "llm_calls",
+      "llm_fallbacks",
+      "phase",
+      "report",
+      "status",
+      "summary",
+      "total_steps"
+    ],
+    "phase": "done",
+    "topic": "types",
+    "elapsed_ms": 4
+  }
+]
